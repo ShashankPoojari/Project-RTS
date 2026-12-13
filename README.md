@@ -18,7 +18,7 @@
 - **Versioned Local Persistence & Offline Audio**: 4 manual save slots + automatic recovery save with corrupted-save validation, persisted Settings, and procedural PCM combat/UI audio synthesis.
 
 ## Opening & Running the Project
-1. Open the root directory in Android Studio (Koala / Ladybug or newer) with JDK 17+.
+1. Open the root directory in Android Studio (Koala / Ladybug or newer) with JDK 21+.
 2. Let Gradle sync automatically.
 3. Run the `app` configuration on an Android phone or tablet (API 24+, landscape mode).
 
