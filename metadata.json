@@ -1,0 +1,6 @@
+{
+  "name": "Private Command",
+  "description": "Offline-first, touch-first 2D military real-time strategy game with 17 units, 5 defenses, 3 tech tiers, procedural maps, fog of war, fair AI, 12 challenges, and interactive tutorial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

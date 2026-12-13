@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer armored bastion hexagon shield -->
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M54,23 L78,34 L78,59 C78,72 67,81 54,86 C41,81 30,72 30,59 L30,34 Z" />
+    <!-- Inner dark command core -->
+    <path
+        android:fillColor="#111923"
+        android:pathData="M54,29 L72,37.5 L72,58 C72,68 63.5,75.5 54,79.5 C44.5,75.5 36,68 36,58 L36,37.5 Z" />
+    <!-- Tactical twin command chevrons -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,36 L67,48 L62.5,52.5 L54,44.5 L45.5,52.5 L41,48 Z" />
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M54,48 L67,60 L62.5,64.5 L54,56.5 L45.5,64.5 L41,60 Z" />
+    <!-- Center tactical star/reticle pip -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M54,62 L58,66 L54,70 L50,66 Z" />
+</vector>

@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Private Command</string>
+    <string name="app_codename">Project Bastion</string>
+    <string name="app_version_label">Alpha v0.001</string>
+    <string name="menu_skirmish">SKIRMISH</string>
+    <string name="menu_challenges">CHALLENGES</string>
+    <string name="menu_tutorial">TUTORIAL</string>
+    <string name="menu_load_game">LOAD MATCH</string>
+    <string name="menu_settings">SETTINGS</string>
+    <string name="menu_resume_recovery">RESUME AUTO-SAVE</string>
+    <string name="action_launch_match">DEPLOY FORCES</string>
+    <string name="action_back">BACK</string>
+    <string name="action_save">SAVE MATCH</string>
+    <string name="action_load">LOAD</string>
+    <string name="action_pause">PAUSE</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_surrender">SURRENDER</string>
+    <string name="action_main_menu">MAIN MENU</string>
+    <string name="action_rematch">REMATCH</string>
+    <string name="status_victory">VICTORY</string>
+    <string name="status_defeat">DEFEAT</string>
+    <string name="status_paused">SIMULATION PAUSED — ORDERS ENABLED</string>
+    <string name="cd_minimap">Tactical minimap</string>
+    <string name="cd_battlefield">Interactive battlefield</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_pause">Pause or resume simulation</string>
+    <string name="cd_speed">Toggle simulation speed</string>
+    <string name="cd_clear_selection">Clear unit selection</string>
+</resources>
